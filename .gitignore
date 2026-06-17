@@ -1,0 +1,8 @@
+# Git worktrees
+.claude/worktrees
+
+# Environment
+.env
+
+# JetBrains
+.idea
